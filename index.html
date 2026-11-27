@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Hostel admission application form">
+  <title>Hostel Admission Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page-shell">
+    <section class="form-card" aria-labelledby="page-title">
+      <header class="form-header">
+        <div class="brand-mark" aria-hidden="true">H</div>
+        <p class="eyebrow">STUDENT RESIDENCE</p>
+        <h1 id="page-title">Hostel Admission Form</h1>
+        <p class="subtitle">Complete the details below to apply for hostel accommodation.</p>
+      </header>
+
+      <form id="admissionForm">
+        <fieldset>
+          <legend><span>01</span> Personal details</legend>
+          <div class="form-grid">
+            <div class="field full">
+              <label for="fullName">Full name <b>*</b></label>
+              <input type="text" id="fullName" name="fullName" placeholder="Enter your full name"
+                     autocomplete="name" minlength="3" maxlength="60" pattern="[A-Za-z .'-]{3,60}" required>
+            </div>
+            <div class="field">
+              <label for="dob">Date of birth <b>*</b></label>
+              <input type="date" id="dob" name="dob" required>
+            </div>
+            <div class="field">
+              <label for="gender">Gender <b>*</b></label>
+              <select id="gender" name="gender" required>
+                <option value="">Select gender</option>
+                <option>Male</option>
+                <option>Female</option>
+                <option>Prefer not to say</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="email">Email address <b>*</b></label>
+              <input type="email" id="email" name="email" placeholder="name@example.com" autocomplete="email" required>
+            </div>
+            <div class="field">
+              <label for="phone">Mobile number <b>*</b></label>
+              <input type="tel" id="phone" name="phone" placeholder="10-digit mobile number"
+                     pattern="[6-9][0-9]{9}" inputmode="numeric" minlength="10" maxlength="10" required>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend><span>02</span> Academic details</legend>
+          <div class="form-grid">
+            <div class="field">
+              <label for="studentId">Admission / roll number <b>*</b></label>
+              <input type="text" id="studentId" name="studentId" placeholder="Enter student ID" maxlength="20" required>
+            </div>
+            <div class="field">
+              <label for="course">Course / department <b>*</b></label>
+              <input type="text" id="course" name="course" placeholder="e.g. B.Tech AI & ML" maxlength="60" required>
+            </div>
+            <div class="field">
+              <label for="year">Year of study <b>*</b></label>
+              <select id="year" name="year" required>
+                <option value="">Choose year</option>
+                <option>1st Year</option>
+                <option>2nd Year</option>
+                <option>3rd Year</option>
+                <option>4th Year</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="semester">Academic semester <b>*</b></label>
+              <select id="semester" name="semester" required>
+                <option value="">Choose semester</option>
+                <option>Semester 1</option><option>Semester 2</option>
+                <option>Semester 3</option><option>Semester 4</option>
+                <option>Semester 5</option><option>Semester 6</option>
+                <option>Semester 7</option><option>Semester 8</option>
+              </select>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend><span>03</span> Hostel preferences</legend>
+          <div class="form-grid">
+            <div class="field">
+              <label for="roomType">Preferred room type <b>*</b></label>
+              <select id="roomType" name="roomType" required>
+                <option value="">Select room type</option>
+                <option>Single sharing</option>
+                <option>Two sharing</option>
+                <option>Three sharing</option>
+                <option>Four sharing</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="joiningDate">Expected joining date <b>*</b></label>
+              <input type="date" id="joiningDate" name="joiningDate" required>
+            </div>
+            <div class="field full">
+              <label for="address">Permanent address <b>*</b></label>
+              <textarea id="address" name="address" rows="3" placeholder="House number, street, city, state and PIN code"
+                        minlength="10" maxlength="250" required></textarea>
+            </div>
+            <div class="field">
+              <label for="guardian">Parent / guardian name <b>*</b></label>
+              <input type="text" id="guardian" name="guardian" minlength="3" maxlength="60" required>
+            </div>
+            <div class="field">
+              <label for="guardianPhone">Guardian contact number <b>*</b></label>
+              <input type="tel" id="guardianPhone" name="guardianPhone" placeholder="10-digit mobile number"
+                     pattern="[6-9][0-9]{9}" inputmode="numeric" maxlength="10" required>
+            </div>
+          </div>
+        </fieldset>
+
+        <label class="consent">
+          <input type="checkbox" id="declaration" name="declaration" required>
+          <span>I confirm that the information provided above is correct to the best of my knowledge. <b>*</b></span>
+        </label>
+
+        <div class="button-row">
+          <button type="reset" class="btn btn-reset">Reset form</button>
+          <button type="submit" class="btn btn-submit">Submit application <span aria-hidden="true">→</span></button>
+        </div>
+        <p class="required-note"><b>*</b> Required fields</p>
+      </form>
+      <footer>HOSTEL ADMISSIONS <span>•</span> STUDENT APPLICATION</footer>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
